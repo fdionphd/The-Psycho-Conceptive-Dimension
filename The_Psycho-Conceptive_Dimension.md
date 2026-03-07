@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-04-15
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398481
 **Subject:** Consciousness Studies
@@ -166,7 +166,7 @@ The implications for education and development are significant. Contemporary ped
 
 ***
 
-**ORCID Verification:** F. Dion, Ph.D. (ORCID: 0009-0008-2558-4897)
+**ORCID Verification:** Dion Fryson, Ph.D. (ORCID: 0009-0008-2558-4897)
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *The Psycho-Conceptive Dimension*. TUOS Press. https://doi.org/10.5281/zenodo.18398481
+Dion Fryson, Ph.D. (2024). *The Psycho-Conceptive Dimension*. TUOS Press. https://doi.org/10.5281/zenodo.18398481
